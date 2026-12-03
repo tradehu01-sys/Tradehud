@@ -2468,7 +2468,22 @@
       button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible { outline:2px solid #8dbaff !important; outline-offset:3px; }
       @media (max-width:600px) { .card,.step-card,.hero-wrap,.promo-banner { border-radius:12px; } }
       @media (prefers-reduced-motion:reduce) { .card,.popular-cascade-card,.account-card,nav a,.auth-btn { transition:none; } }
-.game-shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1rem;margin:1.5rem 0}.game-shop-card{padding:1.5rem}.game-shop-symbol{display:grid;place-items:center;width:64px;height:64px;border-radius:16px;background:#203b61;color:#edf3ff;font-size:1.4rem;font-weight:800}.page-section[data-page="oro"],.page-section[data-page="vendemos-oro"],.page-section[data-page="p2p"],.page-section[data-page="giftcards"],.page-section[data-page="game-detail"]{display:none!important}</style>
+.game-shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1rem;margin:1.5rem 0}.game-shop-card{padding:1.5rem}.game-shop-symbol{display:grid;place-items:center;width:64px;height:64px;border-radius:16px;background:#203b61;color:#edf3ff;font-size:1.4rem;font-weight:800}.page-section[data-page="oro"],.page-section[data-page="vendemos-oro"],.page-section[data-page="p2p"],.page-section[data-page="giftcards"],.page-section[data-page="game-detail"]{display:none!important}
+.shop-product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:stretch}
+.shop-pagination{grid-column:1/-1;display:flex;justify-content:flex-end;align-items:center;gap:12px;font-size:.85rem}
+.shop-pagination button{background:#182b47;color:#edf3ff;border:1px solid #395777;border-radius:8px;padding:8px 12px;cursor:pointer}
+.shop-pagination button:disabled{opacity:.4;cursor:default}
+.shop-product{overflow:hidden;border:1px solid #344c6b;border-radius:14px;background:linear-gradient(160deg,#1b2d48,#101a2b);display:flex;flex-direction:column;min-width:0}
+.shop-category{text-align:center;text-transform:uppercase;font-weight:800;color:#63d8f5;padding:10px;background:#101a2b}
+.shop-cover{width:100%;aspect-ratio:4/3;object-fit:contain;background:radial-gradient(ellipse,#28436a,#0c1526);padding:12px}
+.shop-info{padding:12px;display:flex;flex-direction:column;gap:10px;flex:1}
+.shop-info h3{font-size:.95rem;margin:0;overflow-wrap:anywhere}
+.shop-price{background:#153e56;color:#73e5ff;border:1px solid #397b98;border-radius:7px;padding:8px;font-weight:800;text-align:center;margin-top:auto}
+.shop-status{font-size:.75rem;text-align:center;color:#c5d4e7}
+.shop-buy{background:#24c7e7!important;color:#071c2a!important;border:0;border-radius:8px;padding:11px;font-weight:800;cursor:pointer}
+@media(max-width:850px){.shop-product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:360px){.shop-product-grid{gap:8px}.shop-info{padding:8px}}
+</style>
   
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"TradeHud","url":"https://tradeshud.com/","logo":"https://i.imgur.com/qi2Wg8a.png"}</script>
   </head>
@@ -2968,7 +2983,7 @@
             <div class="server-head" style="margin-top:.6rem;">
               <input id="streamingSearch" class="oro-search streaming-search" type="text" placeholder="Buscar streaming..." />
             </div>
-            <div id="streamingCategoryGrid" class="server-row" style="margin-top:.75rem;"></div>
+            <div id="streamingCategoryGrid" class="shop-product-grid" style="margin-top:.75rem;"></div>
           </article>
         </div>
       </section>
@@ -7222,16 +7237,41 @@ async function saveTicketToProfile(payload = {}, successMessage = '✅ Orden cre
           renderStreamingTerms(name, prices);
           openDigitalOrderPage('streaming');
         };
-        categories.forEach((cat, index) => {
-          const btn = document.createElement('button');
-          btn.className = 'server';
-          btn.type = 'button';
-          btn.innerHTML = `<div class="server-icon"><img src="${resolveMarketCategoryImage('streaming', cat)}" alt="${cat.name}" style="border-radius:999px;object-fit:cover;" onerror="this.onerror=null;this.src='${getStableCategoryFallbackImage('streaming', cat.name)}';" /></div><span class="server-name">${cat.name}</span><div class="market-card-meta"><span class="market-card-chip">🎬 Streaming</span><span class="market-card-chip">⚡ Rápido</span></div>`;
-          btn.addEventListener('click', () => {
-            openStreamingModal(cat.name);
-          });
-          streamingCategoryGrid.appendChild(btn);
+        const products = categories.flatMap(cat => {
+          const entries = bucket.prices.filter(p => p.toLowerCase().includes(cat.name.toLowerCase()));
+          return entries.length ? entries.map(raw => ({cat,raw})) : [{cat,raw:''}];
         });
+        const pageSize = 12;
+        let page = 0;
+        const draw = () => {
+          streamingCategoryGrid.replaceChildren();
+          const pages = Math.max(1, Math.ceil(products.length / pageSize));
+          const controls = document.createElement('div');
+          controls.className = 'shop-pagination';
+          const prev = document.createElement('button'), next = document.createElement('button'), label = document.createElement('span');
+          prev.type = next.type = 'button'; prev.textContent = 'Anterior'; next.textContent = 'Siguiente';
+          prev.disabled = page === 0; next.disabled = page >= pages - 1;
+          label.textContent = 'Página ' + (page+1) + ' de ' + pages;
+          prev.onclick = () => { page--; draw(); }; next.onclick = () => { page++; draw(); };
+          controls.append(prev,label,next); streamingCategoryGrid.append(controls);
+          products.slice(page*pageSize,(page+1)*pageSize).forEach(({cat,raw}) => {
+            const card = document.createElement('article'); card.className = 'shop-product';
+            const heading = document.createElement('div'); heading.className = 'shop-category'; heading.textContent = cat.name;
+            const cover = document.createElement('img'); cover.className = 'shop-cover'; cover.src = resolveMarketCategoryImage('streaming',cat); cover.alt = cat.name; cover.loading = 'lazy';
+            cover.onerror = () => { cover.onerror = null; cover.src = getStableCategoryFallbackImage('streaming',cat.name); };
+            const info = document.createElement('div'); info.className = 'shop-info';
+            const title = document.createElement('h3'); title.textContent = raw || cat.name;
+            const price = document.createElement('div'); price.className = 'shop-price';
+            const amount = raw.match(/(\d+(?:[.,]\d+)?)\$/);
+            price.textContent = amount ? 'USD $' + amount[1] : 'Precio por confirmar';
+            const status = document.createElement('div'); status.className = 'shop-status'; status.textContent = 'Disponibilidad por confirmar';
+            const buy = document.createElement('button'); buy.type = 'button'; buy.className = 'shop-buy'; buy.textContent = 'Ver plan';
+            buy.onclick = () => { openStreamingModal(cat.name); if(raw){ const upper=raw.toUpperCase(); streamingAccountType.value=upper.includes('CUENTA COMPLETA')?'Cuenta completa':'Perfil'; const duration=upper.includes('AÑO')?'1 año':upper.includes('MES')?'1 mes':''; if(duration)streamingDuration.value=duration; streamingAccountType.onchange?.(); } };
+            info.append(title,price,status,buy); card.append(heading,cover,info); streamingCategoryGrid.append(card);
+          });
+          if (!products.length) { const empty=document.createElement('p'); empty.textContent='No se encontraron productos.'; streamingCategoryGrid.append(empty); }
+        };
+        draw();
       }
 
 
