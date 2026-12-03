@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="canonical" href="https://tradeshud.com/" />
-    <title>TradeHud | Compra y Venta de Oro MMORPG</title>
-    <meta name="description" content="TradeHud marketplace MMORPG: compra y venta de oro, cuentas, streaming, giftcards y servicios P2P con soporte por ticket." />
+    <title>TradeHud | Streaming y videojuegos</title>
+    <meta name="description" content="TradeHud: suscripciones de streaming y videojuegos digitales con atención por ticket." />
     <meta property="og:image" content="https://i.imgur.com/qi2Wg8a.png" />
     <meta property="og:image:secure_url" content="https://i.imgur.com/qi2Wg8a.png" />
     <meta property="og:image:type" content="image/png" />
@@ -2468,7 +2468,7 @@
       button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible { outline:2px solid #8dbaff !important; outline-offset:3px; }
       @media (max-width:600px) { .card,.step-card,.hero-wrap,.promo-banner { border-radius:12px; } }
       @media (prefers-reduced-motion:reduce) { .card,.popular-cascade-card,.account-card,nav a,.auth-btn { transition:none; } }
-</style>
+.game-shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1rem;margin:1.5rem 0}.game-shop-card{padding:1.5rem}.game-shop-symbol{display:grid;place-items:center;width:64px;height:64px;border-radius:16px;background:#203b61;color:#edf3ff;font-size:1.4rem;font-weight:800}.page-section[data-page="oro"],.page-section[data-page="vendemos-oro"],.page-section[data-page="p2p"],.page-section[data-page="giftcards"],.page-section[data-page="game-detail"]{display:none!important}</style>
   
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"TradeHud","url":"https://tradeshud.com/","logo":"https://i.imgur.com/qi2Wg8a.png"}</script>
   </head>
@@ -2495,14 +2495,7 @@
             <img id="mainLogoImg" src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 900 420%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 x2=%221%22%3E%3Cstop stop-color=%22%23110f0a%22/%3E%3Cstop offset=%221%22 stop-color=%22%231f1608%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%22900%22 height=%22420%22 fill=%22%23070b15%22/%3E%3Crect x=%2226%22 y=%2226%22 width=%22848%22 height=%22368%22 rx=%2244%22 fill=%22url(%23g)%22 stroke=%22%23d8a83c%22 stroke-width=%226%22/%3E%3Ctext x=%22450%22 y=%22210%22 text-anchor=%22middle%22 fill=%22%23f6ca63%22 font-size=%22104%22 font-family=%22Arial%22 font-weight=%22800%22%3ETRADEHUB%3C/text%3E%3Ctext x=%22450%22 y=%22285%22 text-anchor=%22middle%22 fill=%22%23ececec%22 font-size=%2260%22 font-family=%22Arial%22 font-weight=%22700%22%3EMMORPG%3C/text%3E%3C/svg%3E" alt="TradeHud" onerror="this.onerror=null;this.src='https://i.imgur.com/yHA321T.png';" />
           </a>
         </div>
-        <nav>
-          <a href="#inicio" data-page-link data-page="inicio" data-i18n="navHome">Inicio</a>
-          <a href="#oro" data-page-link data-page="oro" data-i18n="navMarketplace">Marketplace</a>
-          <a href="#vender" data-page-link data-page="vendemos-oro" data-i18n="navSellGold">Vender tu oro</a>
-              <a href="#streaming" data-page-link data-page="streaming">Streaming</a>
-              <a href="#giftcards" data-page-link data-page="giftcards">GiftCards</a>
-              <a href="#p2p" data-page-link data-page="p2p">P2P</a>
-        </nav>
+        <nav><a href="#inicio" data-page-link data-page="inicio" data-i18n="navHome">Inicio</a><a href="#streaming" data-page-link data-page="streaming">Streaming</a><a href="#videojuegos" data-page-link data-page="videojuegos">Videojuegos</a></nav>
         <div class="nav-actions">
           <div class="language-switch" aria-label="Language switch">
             <button class="language-mini active" type="button" data-lang-option="es">ES</button>
@@ -2521,57 +2514,25 @@
     </header>
 
     <section class="top-banner-cascade" aria-label="Promociones destacadas TradeHud">
-      <div class="banner-marquee">
-        <a class="promo-banner" href="#oro" data-page-link data-page="oro">
-          <span class="promo-icon" aria-hidden="true">🛒</span>
-          <span class="promo-copy"><strong>Marketplace MMORPG activo</strong><span>Oro, cuentas y servicios con tickets seguros y atención directa.</span></span>
-          <span class="promo-cta">Ver juegos</span>
-        </a>
-        <a class="promo-banner" href="#vender" data-page-link data-page="vendemos-oro">
-          <span class="promo-icon" aria-hidden="true">💰</span>
-          <span class="promo-copy"><strong>Vende tu oro rápido</strong><span>Conecta con soporte, confirma stock y recibe pago por método acordado.</span></span>
-          <span class="promo-cta">Vender ahora</span>
-        </a>
+      <div class="banner-marquee"><a class="promo-banner" href="#videojuegos" data-page-link data-page="videojuegos"><span class="promo-icon" aria-hidden="true">🎮</span><span class="promo-copy"><strong>Videojuegos digitales</strong><span>Consulta títulos y disponibilidad por plataforma.</span></span><span class="promo-cta">Explorar</span></a>
+        
+        
         <a class="promo-banner" href="#streaming" data-page-link data-page="streaming">
           <span class="promo-icon" aria-hidden="true">🎬</span>
-          <span class="promo-copy"><strong>Streaming y cuentas digitales</strong><span>Planes claros, precios visibles y entrega guiada por ticket.</span></span>
+          <span class="promo-copy"><strong>Suscripciones de streaming</strong><span>Planes claros, precios visibles y entrega guiada por ticket.</span></span>
           <span class="promo-cta">Explorar</span>
         </a>
-        <a class="promo-banner" href="#giftcards" data-page-link data-page="giftcards">
-          <span class="promo-icon" aria-hidden="true">🎁</span>
-          <span class="promo-copy"><strong>GiftCards listas para pedir</strong><span>Amazon, Steam, Roblox, PlayStation y más giftcards digitales.</span></span>
-          <span class="promo-cta">Comprar</span>
-        </a>
-        <a class="promo-banner" href="#p2p" data-page-link data-page="p2p">
-          <span class="promo-icon" aria-hidden="true">🔁</span>
-          <span class="promo-copy"><strong>P2P con moderación TradeHud</strong><span>Zinli, PayPal y cambios BS/USDT con datos guardados en ticket.</span></span>
-          <span class="promo-cta">P2P</span>
-        </a>
-        <a class="promo-banner" href="#oro" data-page-link data-page="oro" aria-hidden="true" tabindex="-1">
-          <span class="promo-icon" aria-hidden="true">🛒</span>
-          <span class="promo-copy"><strong>Marketplace MMORPG activo</strong><span>Oro, cuentas y servicios con tickets seguros y atención directa.</span></span>
-          <span class="promo-cta">Ver juegos</span>
-        </a>
-        <a class="promo-banner" href="#vender" data-page-link data-page="vendemos-oro" aria-hidden="true" tabindex="-1">
-          <span class="promo-icon" aria-hidden="true">💰</span>
-          <span class="promo-copy"><strong>Vende tu oro rápido</strong><span>Conecta con soporte, confirma stock y recibe pago por método acordado.</span></span>
-          <span class="promo-cta">Vender ahora</span>
-        </a>
+        
+        
+        
+        
         <a class="promo-banner" href="#streaming" data-page-link data-page="streaming" aria-hidden="true" tabindex="-1">
           <span class="promo-icon" aria-hidden="true">🎬</span>
-          <span class="promo-copy"><strong>Streaming y cuentas digitales</strong><span>Planes claros, precios visibles y entrega guiada por ticket.</span></span>
+          <span class="promo-copy"><strong>Suscripciones de streaming</strong><span>Planes claros, precios visibles y entrega guiada por ticket.</span></span>
           <span class="promo-cta">Explorar</span>
         </a>
-        <a class="promo-banner" href="#giftcards" data-page-link data-page="giftcards" aria-hidden="true" tabindex="-1">
-          <span class="promo-icon" aria-hidden="true">🎁</span>
-          <span class="promo-copy"><strong>GiftCards listas para pedir</strong><span>Amazon, Steam, Roblox, PlayStation y más giftcards digitales.</span></span>
-          <span class="promo-cta">Comprar</span>
-        </a>
-        <a class="promo-banner" href="#p2p" data-page-link data-page="p2p" aria-hidden="true" tabindex="-1">
-          <span class="promo-icon" aria-hidden="true">🔁</span>
-          <span class="promo-copy"><strong>P2P con moderación TradeHud</strong><span>Zinli, PayPal y cambios BS/USDT con datos guardados en ticket.</span></span>
-          <span class="promo-cta">P2P</span>
-        </a>
+        
+        
       </div>
     </section>
 
@@ -2579,20 +2540,12 @@
       <section class="hero page-section" id="inicio" data-page="inicio">
         <div class="container hero-wrap">
           <article class="glass">
-            <div class="wow-ambient" aria-hidden="true">
-              <span class="mist gold"></span>
-              <span class="mist arcane"></span>
-              <span class="rune r1">arcane • valor • horda</span>
-              <span class="rune r2">alliance • mythic • gold</span>
-            </div>
-            <h1 data-i18n="heroTitle">TradeHub: compra, venta y servicios para gamers</h1>
+            
+            <h1 data-i18n="heroTitle">TradeHud: streaming y videojuegos digitales</h1>
             <p class="lead">
-              <span data-i18n="heroLead">Plataforma enfocada en personas, con navegación simple, procesos claros y atención directa para cada pedido.</span>
+              <span data-i18n="heroLead">Encuentra entretenimiento digital y consulta disponibilidad, precios y condiciones antes de comprar.</span>
             </p>
-            <div class="cta-row">
-              <a class="btn" href="#oro" data-i18n="navMarketplace">Marketplace</a>
-              <a class="btn alt" href="#vender" data-page-link data-page="vendemos-oro" data-i18n="navSellGold">Vender tu oro</a>
-            </div>
+            <div class="cta-row"><a class="btn" href="#streaming" data-page-link data-page="streaming">Ver streaming</a><a class="btn alt" href="#videojuegos" data-page-link data-page="videojuegos">Ver videojuegos</a></div>
           </article>
           <aside class="hero-right">
             <div class="mini"><strong>Entrega inmediata</strong><br /><small>Stocks y respuesta rápida.</small></div>
@@ -2602,28 +2555,7 @@
         </div>
       </section>
 
-      <section id="juegos-populares" class="page-section" data-page="inicio">
-        <div class="container">
-          <h2 class="section-title">Juegos <span>populares</span></h2>
-          <article class="home-block popular-grid" id="popularCascadeGrid">
-            <div class="home-item">
-              <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200&auto=format&fit=crop" alt="World of Warcraft" />
-              <h3>World of Warcraft</h3>
-              <p>Oro, boosts y soporte rápido para retail, classic y temporadas.</p>
-            </div>
-            <div class="home-item">
-              <img src="https://images.unsplash.com/photo-1579373903781-fd5c0c30c4cd?q=80&w=1200&auto=format&fit=crop" alt="Albion Online" />
-              <h3>Albion Online</h3>
-              <p>Compra y venta segura de silver con atención personalizada.</p>
-            </div>
-            <div class="home-item">
-              <img src="https://images.unsplash.com/photo-1560419015-7c427e8ae5ba?q=80&w=1200&auto=format&fit=crop" alt="Lineage 2 Reborn" />
-              <h3>Lineage 2 Reborn</h3>
-              <p>Adena e ítems premium con validación y seguimiento en cada trato.</p>
-            </div>
-          </article>
-        </div>
-      </section>
+      <section id="juegos-populares" class="page-section" data-page="inicio"><div class="container"><h2 class="section-title">Explora <span>el catálogo</span></h2><article class="home-block services-grid"><a class="home-item" href="#streaming" data-page-link data-page="streaming"><h3>Streaming</h3><p>Consulta planes y suscripciones.</p></a><a class="home-item" href="#videojuegos" data-page-link data-page="videojuegos"><h3>Videojuegos</h3><p>Consulta juegos digitales por plataforma.</p></a></article></div></section>
 
       <section id="quienes-somos" class="page-section" data-page="inicio">
         <div class="container">
@@ -2631,8 +2563,7 @@
           <div class="about-grid">
             <article class="glass">
               <p class="lead" style="margin-top:0;">
-                En TradeHud somos una comunidad enfocada en comercio seguro para MMORPG. Ayudamos a jugadores a comprar oro,
-                vender recursos y contratar servicios con procesos claros, soporte humano y seguimiento en cada operación.
+                TradeHud es una tienda de entretenimiento digital enfocada en suscripciones de streaming y videojuegos, con atención y seguimiento de pedidos.
               </p>
               <p class="lead" style="margin-top:0.35rem;">
                 Nuestra prioridad es la confianza: verificamos pedidos, confirmamos disponibilidad en tiempo real y mantenemos
@@ -2660,38 +2591,7 @@
         </div>
       </section>
 
-      <section id="servicios-detallados" class="page-section" data-page="inicio">
-        <div class="container">
-          <h2 class="section-title">Servicios <span>detallados</span></h2>
-          <article class="home-block services-grid">
-            <div class="home-item">
-              <img src="https://i.imgur.com/UiHN4SB.png" alt="Oro y monedas" />
-              <h3>Oro y monedas</h3>
-              <p>Precios claros, stock confirmado y entrega rápida.</p>
-            </div>
-            <div class="home-item">
-              <img src="https://i.imgur.com/yHA321T.png" alt="Boosting personalizado" />
-              <h3>Boosting personalizado</h3>
-              <p>Subidas, dungeons y metas PvE/PvP con jugadores expertos.</p>
-            </div>
-            <div class="home-item">
-              <img src="https://i.imgur.com/3EGEUQd.png" alt="Cuentas y servicios" />
-              <h3>Cuentas y servicios</h3>
-              <p>Publica y vende con mediación segura dentro de la comunidad.</p>
-            </div>
-          </article>
-          <article class="gold-feature-showcase" aria-label="Accesos directos de oro destacados">
-            <button class="gold-feature-link" type="button" data-featured-gold-game="World of Warcraft 20th Anniversary TBC">
-              <img src="https://i.imgur.com/1ku9XBY.png" alt="WoW Classic Burning Crusade TBC" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://i.imgur.com/UiHN4SB.png';" />
-              <strong>WoW Classic Burning Crusade TBC</strong>
-            </button>
-            <button class="gold-feature-link" type="button" data-featured-gold-game="Albion Online">
-              <img src="https://i.imgur.com/kTH7qDn.png" alt="Mercado de Albion Online" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://i.imgur.com/UiHN4SB.png';" />
-              <strong>Mercado de Albion Online</strong>
-            </button>
-          </article>
-        </div>
-      </section>
+      
 
       <section id="beneficios" class="page-section" data-page="inicio">
         <div class="container">
@@ -2722,11 +2622,11 @@
           <article class="home-block steps-list">
             <div class="step-card">
               <strong>1</strong>
-              <p>Selecciona el juego y el servicio que necesitas desde Oro o Servicios.</p>
+              <p>Selecciona streaming o videojuegos.</p>
             </div>
             <div class="step-card">
               <strong>2</strong>
-              <p>Contacta por Discord/WhatsApp y comparte servidor, facción y cantidad.</p>
+              <p>Consulta el plan o título, la plataforma y la región.</p>
             </div>
             <div class="step-card">
               <strong>3</strong>
@@ -2762,7 +2662,7 @@
           <h2 class="section-title">Preguntas <span>frecuentes</span></h2>
           <article class="home-block faq-grid">
             <details class="faq-item">
-              <summary>¿Cuánto tarda una entrega de oro?</summary>
+              <summary>¿Cuánto tarda una entrega digital?</summary>
               <p>Depende del juego y del stock disponible; normalmente se confirma en minutos y se coordina la entrega en el mismo turno de atención.</p>
             </details>
             <details class="faq-item">
@@ -2770,8 +2670,8 @@
               <p>Trabajamos con Binance, Bitcoin, Zinli, PayPal y otros métodos digitales disponibles en la sección de pagos.</p>
             </details>
             <details class="faq-item">
-              <summary>¿También compran oro a jugadores?</summary>
-              <p>Sí. En “Vender tu oro” puedes abrir ticket y te guiamos en todo el proceso de validación y pago.</p>
+              <summary>¿Cómo consulto un videojuego?</summary>
+              <p>En Videojuegos puedes consultar disponibilidad y precio mediante el canal de soporte.</p>
             </details>
           </article>
         </div>
@@ -3060,6 +2960,7 @@
         </div>
       </section>
 
+<section id="videojuegos" class="page-section" data-page="videojuegos"><div class="container"><h2 class="section-title">Videojuegos <span>digitales</span></h2><p>Consulta disponibilidad, región y precio antes de realizar un pedido. Los títulos y precios aún están por confirmar.</p><div class="game-shop-grid"><article class="card game-shop-card"><span class="game-shop-symbol" aria-hidden="true">PC</span><h3>PC / Steam</h3><p>Consulta juegos digitales para esta plataforma.</p><a class="btn" href="https://discord.gg/jSSPHhGWv2" target="_blank" rel="noopener noreferrer">Consultar disponibilidad</a></article><article class="card game-shop-card"><span class="game-shop-symbol" aria-hidden="true">PS</span><h3>PlayStation</h3><p>Consulta juegos digitales para esta plataforma.</p><a class="btn" href="https://discord.gg/jSSPHhGWv2" target="_blank" rel="noopener noreferrer">Consultar disponibilidad</a></article><article class="card game-shop-card"><span class="game-shop-symbol" aria-hidden="true">XB</span><h3>Xbox</h3><p>Consulta juegos digitales para esta plataforma.</p><a class="btn" href="https://discord.gg/jSSPHhGWv2" target="_blank" rel="noopener noreferrer">Consultar disponibilidad</a></article><article class="card game-shop-card"><span class="game-shop-symbol" aria-hidden="true">NS</span><h3>Nintendo</h3><p>Consulta juegos digitales para esta plataforma.</p><a class="btn" href="https://discord.gg/jSSPHhGWv2" target="_blank" rel="noopener noreferrer">Consultar disponibilidad</a></article></div></div></section>
       <section id="streaming" class="page-section" data-page="streaming">
         <div class="container">
           <h2 class="section-title">Sección de <span>Streaming</span></h2>
@@ -3224,7 +3125,7 @@
     <footer>
       <div class="container footer-top">
         <h3 class="footer-title">TRADEHUD</h3>
-        <p>Panel especializado en la compra y venta de monedas, cuentas y servicios MMORPG.</p>
+        <p>Tienda de streaming y videojuegos digitales.</p>
         <div class="footer-social">
           <a href="https://www.facebook.com/profile.php?id=61582836070089" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook" /></a>
           <a href="https://www.youtube.com/channel/UCJvhSvnlYs8pKYx3lwy4p2g" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" /></a>
@@ -3247,11 +3148,11 @@
           <h4>Enlaces importantes</h4>
           <ul>
             <li><a href="#inicio" data-page-link data-page="inicio" data-i18n="navHome">Inicio</a></li>
-            <li><a href="#oro" data-page-link data-page="oro" data-i18n="navMarketplace">Marketplace</a></li>
-            <li><a href="#vender" data-page-link data-page="vendemos-oro" data-i18n="navSellGold">Vender tu oro</a></li>
-            <li><a href="#streaming" data-page-link data-page="streaming">Streaming</a></li>
-            <li><a href="#giftcards" data-page-link data-page="giftcards">GiftCards</a></li>
-            <li><a href="#p2p" data-page-link data-page="p2p">P2P</a></li>
+            
+            
+            <li><a href="#streaming" data-page-link data-page="streaming">Streaming</a></li><li><a href="#videojuegos" data-page-link data-page="videojuegos">Videojuegos</a></li>
+            
+            
           </ul>
         </div>
         <div class="footer-box">
@@ -6998,6 +6899,7 @@ async function saveTicketToProfile(payload = {}, successMessage = '✅ Orden cre
       }
 
       function setActivePage(page) {
+        if (['oro','vendemos-oro','p2p','giftcards','game-detail'].includes(page)) page = 'videojuegos';
         pageSections.forEach((section) => {
           section.classList.toggle('active-page', section.dataset.page === page);
         });
@@ -7014,6 +6916,7 @@ async function saveTicketToProfile(payload = {}, successMessage = '✅ Orden cre
       }
 
       function showPage(page, targetId = '') {
+        if (['oro','vendemos-oro','p2p','giftcards','game-detail'].includes(page)) { page = 'videojuegos'; targetId = ''; }
         if (!page) return;
         if (['streaming', 'giftcards', 'p2p'].includes(page)) setActiveMarketType(page);
         const pageHashMap = { inicio: '#inicio', oro: '#oro', 'vendemos-oro': '#vender', streaming: '#streaming', giftcards: '#giftcards', p2p: '#p2p', legal: '#legal' };
@@ -9891,13 +9794,13 @@ async function saveGoldPriceRemote({ game, server, amount, price, sortOrder = 0 
           login: 'Ingresar',
           profile: 'Perfil',
           adminAccess: 'Acceso Admin',
-          heroTitle: 'TradeHub: compra, venta y servicios para gamers',
-          heroLead: 'Plataforma enfocada en personas, con navegación simple, procesos claros y atención directa para cada pedido.',
+          heroTitle: 'TradeHud: streaming y videojuegos digitales',
+          heroLead: 'Encuentra entretenimiento digital y consulta disponibilidad, precios y condiciones antes de comprar.',
           marketTitle: 'Sección de Marketplace',
           p2pTitle: 'Sección P2P',
           loadingSection: 'Cargando sección...',
           dbChecking: 'Base de datos: verificando...',
-          pageTitle: 'TradeHud | Compra y Venta de Oro MMORPG'
+          pageTitle: 'TradeHud | Streaming y videojuegos'
         },
         en: {
           startupTitle: 'Choose language',
@@ -9910,13 +9813,13 @@ async function saveGoldPriceRemote({ game, server, amount, price, sortOrder = 0 
           login: 'Log in',
           profile: 'Profile',
           adminAccess: 'Admin Access',
-          heroTitle: 'TradeHub: buying, selling, and services for gamers',
+          heroTitle: 'TradeHud: streaming and digital video games',
           heroLead: 'A people-focused platform with simple navigation, clear processes, and direct support for every order.',
           marketTitle: 'Marketplace Section',
           p2pTitle: 'P2P Section',
           loadingSection: 'Loading section...',
           dbChecking: 'Database: checking...',
-          pageTitle: 'TradeHud | MMORPG Gold Buying and Selling'
+          pageTitle: 'TradeHud | Streaming and video games'
         }
       };
       let currentLanguage = window.__tradehudLanguage || 'es';
