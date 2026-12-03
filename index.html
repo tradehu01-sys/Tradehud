@@ -2436,6 +2436,38 @@
         box-shadow: 0 0 0 1px #ffffff !important;
       }
 
+
+      /* TradeHud Premium Dark — visual layer only */
+      :root {
+        --bg:#080d19; --panel:#101a2b; --panel-2:#152238;
+        --line:#2a3d59; --text:#edf3ff; --muted:#b6c5dc;
+        --primary:#2563eb; --accent:#8dbaff; --gold:#e6bd68;
+      }
+      body { background:#080d19 !important; background-image:radial-gradient(ellipse at 50% 0%,#162b4b 0%,#080d19 65%) !important; }
+      header { background:rgba(8,13,25,.94) !important; border-color:#263954 !important; backdrop-filter:blur(16px); }
+      nav a,.admin-open,.discord-nav-btn,.auth-btn,.panel-tab {
+        background:linear-gradient(145deg,#182a46,#101b30) !important;
+        border-color:#344e76 !important; color:#edf3ff !important;
+        transition:background .18s ease,border-color .18s ease,box-shadow .18s ease;
+      }
+      .hero-wrap,.card,.step-card,.popular-cascade-card,.account-card,.order-card,.footer-box,.streaming-field-card,.giftcard-guide-card,.gold-summary-card,.boost-summary-card,.accounts-panel,.oro-panel,.window-card,.admin-card,.config-card,.profile-password-card {
+        background:linear-gradient(155deg,#18263d,#101a2b 75%) !important;
+        border-color:#30435e !important; border-radius:16px;
+        box-shadow:0 8px 24px rgba(0,0,0,.22) !important;
+      }
+      .card,.popular-cascade-card,.account-card,.step-card { transition:border-color .2s ease,box-shadow .2s ease; }
+      .card:hover,.popular-cascade-card:hover,.account-card:hover { border-color:#6499ed !important; box-shadow:0 10px 30px rgba(24,75,160,.23) !important; }
+      .top-banner-cascade { background:#101a2b !important; border-color:#2a3d59 !important; }
+      .top-banner-cascade::before { background:linear-gradient(90deg,#101a2b,transparent); }
+      .top-banner-cascade::after { background:linear-gradient(270deg,#101a2b,transparent); }
+      .promo-banner,.promo-banner:nth-child(2n),.promo-banner:nth-child(3n) { background:linear-gradient(135deg,#203b61,#101a2b) !important; border-color:#385579 !important; }
+      .promo-cta,.create-order-btn,.ticket-send-btn,#authLoginBtn,#boostCreateTicketBtn { background:linear-gradient(135deg,#2458cc,#1d4ed8) !important; color:#fff !important; border-color:#6499ed !important; }
+      .section-title { letter-spacing:.015em; }
+      input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),select,textarea { background-color:#0d1728 !important; border-color:#3a506e !important; color:#edf3ff !important; }
+      input::placeholder,textarea::placeholder { color:#b6c5dc !important; }
+      button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible { outline:2px solid #8dbaff !important; outline-offset:3px; }
+      @media (max-width:600px) { .card,.step-card,.hero-wrap,.promo-banner { border-radius:12px; } }
+      @media (prefers-reduced-motion:reduce) { .card,.popular-cascade-card,.account-card,nav a,.auth-btn { transition:none; } }
 </style>
   
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"TradeHud","url":"https://tradeshud.com/","logo":"https://i.imgur.com/qi2Wg8a.png"}</script>
