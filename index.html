@@ -2483,7 +2483,7 @@
 .shop-buy{background:#24c7e7!important;color:#071c2a!important;border:0;border-radius:8px;padding:11px;font-weight:800;cursor:pointer}
 @media(max-width:850px){.shop-product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:360px){.shop-product-grid{gap:8px}.shop-info{padding:8px}}
-</style>
+.front-category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0 24px}.front-category{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:clamp(16px,4vw,32px);border:1px solid #395777;border-radius:18px;background:linear-gradient(135deg,#203b61,#101a2b);color:#edf3ff;text-decoration:none;min-width:0}.front-category>span{font-size:2rem}.front-category h3,.front-category p{margin:0}.front-category strong{color:#73e5ff;margin-top:auto}.front-category:hover{border-color:#73e5ff!important}@media(max-width:480px){.front-category-grid{gap:10px}.front-category h3{font-size:1rem}.front-category p{font-size:.8rem}.front-category strong{font-size:.8rem}}</style>
   
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"TradeHud","url":"https://tradeshud.com/","logo":"https://i.imgur.com/qi2Wg8a.png"}</script>
   </head>
@@ -2528,7 +2528,11 @@
       </div>
     </header>
 
-    <section class="top-banner-cascade" aria-label="Promociones destacadas TradeHud">
+    
+
+    <main>
+<section id="juegos-populares" class="page-section" data-page="inicio"><div class="container"><h2 class="section-title">Elige una <span>categoría</span></h2><div class="front-category-grid"><a class="front-category" href="#streaming" data-page-link data-page="streaming"><span aria-hidden="true">▶</span><h3>Streaming</h3><p>Películas, series y suscripciones</p><strong>Ver catálogo →</strong></a><a class="front-category" href="#videojuegos" data-page-link data-page="videojuegos"><span aria-hidden="true">🎮</span><h3>Videojuegos</h3><p>Juegos digitales para PC y consolas</p><strong>Ver catálogo →</strong></a></div></div></section>
+<div class="page-section" data-page="inicio"><section class="top-banner-cascade" aria-label="Promociones destacadas TradeHud">
       <div class="banner-marquee"><a class="promo-banner" href="#videojuegos" data-page-link data-page="videojuegos"><span class="promo-icon" aria-hidden="true">🎮</span><span class="promo-copy"><strong>Videojuegos digitales</strong><span>Consulta títulos y disponibilidad por plataforma.</span></span><span class="promo-cta">Explorar</span></a>
         
         
@@ -2549,9 +2553,7 @@
         
         
       </div>
-    </section>
-
-    <main>
+    </section></div>
       <section class="hero page-section" id="inicio" data-page="inicio">
         <div class="container hero-wrap">
           <article class="glass">
@@ -2570,7 +2572,7 @@
         </div>
       </section>
 
-      <section id="juegos-populares" class="page-section" data-page="inicio"><div class="container"><h2 class="section-title">Explora <span>el catálogo</span></h2><article class="home-block services-grid"><a class="home-item" href="#streaming" data-page-link data-page="streaming"><h3>Streaming</h3><p>Consulta planes y suscripciones.</p></a><a class="home-item" href="#videojuegos" data-page-link data-page="videojuegos"><h3>Videojuegos</h3><p>Consulta juegos digitales por plataforma.</p></a></article></div></section>
+      
 
       <section id="quienes-somos" class="page-section" data-page="inicio">
         <div class="container">
